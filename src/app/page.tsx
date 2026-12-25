@@ -6,7 +6,7 @@ const contactLinks = [
   { href: "mailto:andrew@duetlabs.co", label: "andrew@duetlabs.co" },
   { href: "https://github.com/andrewheejay", label: "github" },
   { href: "https://www.linkedin.com/in/andrewheejay/", label: "linkedin" },
-  { href: "https://x.com/andrewheejay", label: "x" },
+  { href: "https://x.com/andrewheejay", label: "twitter" },
 ];
 
 export default function Home() {
@@ -16,7 +16,7 @@ export default function Home() {
 
       <section className="space-y-flow max-w-measure">
         <p>
-          <strong>hey i&apos;m andrew.</strong> cofounder &amp; cto @{" "}
+          <strong>hey, i&apos;m andrew.</strong> cofounder &amp; cto @{" "}
           <a href="https://duetlabs.co" {...ext}>
             duet labs
           </a>{" "}
@@ -43,7 +43,7 @@ export default function Home() {
           <a href="https://github.com/andrewheejay/Authentivox" {...ext}>
             real-time voice phishing detection
           </a>
-          . more recently, i&apos;ve been{" "}
+          . lately, i&apos;ve been{" "}
           <a href="https://github.com/andrewheejay/act-weight-editing" {...ext}>
             editing robot policies without retraining
           </a>{" "}
