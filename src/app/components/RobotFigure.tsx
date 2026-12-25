@@ -55,13 +55,15 @@ export default function RobotFigure() {
   }, [ready]);
 
   return (
-    <figure className="m-0 mb-9 flex flex-col gap-1.5">
+    <figure className="m-0 mb-4 flex flex-col gap-1.5">
       <Script src="/duet-robots.js" strategy="afterInteractive" onReady={() => setReady(true)} />
       <button
         type="button"
         aria-label={ARIA}
         onClick={() => robots.current?.toggle()}
-        className="block w-full cursor-pointer border-0 bg-transparent p-0"
+        // On short screens the figure shrinks so the whole page fits: 490px is
+        // everything else on the page, 1.83 is the canvas width over height.
+        className="block w-full cursor-pointer border-0 bg-transparent p-0 sm:mx-auto sm:max-w-[max(360px,calc((100dvh-490px)*1.83))]"
       >
         <canvas ref={canvasRef} className="block w-full" />
       </button>

@@ -35,7 +35,7 @@ export default function RootLayout({
       <body className="antialiased min-h-screen">
         {/* 672px column (idhant's), 68ch prose measure inside it (allen's).
             Padding steps down under 640px the way both siblings' does. */}
-        <main className="max-w-2xl mx-auto px-5 pt-8 pb-12 sm:px-6 sm:pt-16 sm:pb-20">
+        <main className="max-w-2xl mx-auto px-5 pt-2 pb-6 sm:px-6">
           {children}
         </main>
       </body>
